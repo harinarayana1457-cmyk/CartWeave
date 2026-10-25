@@ -9,6 +9,7 @@ A self-hosted **Model Context Protocol (MCP `2025-11-25` Streamable HTTP)** serv
 [![MCP Specification](https://img.shields.io/badge/MCP-2025--11--25_Streamable_HTTP-06B6D4?style=for-the-badge&logo=fastapi&logoColor=white)](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
 [![AWS Bedrock](https://img.shields.io/badge/Amazon_Bedrock-Converse_API-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/bedrock/)
 [![Alexa+ Ready](https://img.shields.io/badge/Alexa+-Echo_Show_15_UI-4F46E5?style=for-the-badge&logo=amazon-alexa&logoColor=white)](https://developer.amazon.com/docs/alexaplus/add-ons/mcp-toolkit-overview.html)
+[![Demo Video](https://img.shields.io/badge/YouTube-Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=kipLT1qAXUU)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
@@ -16,6 +17,7 @@ A self-hosted **Model Context Protocol (MCP `2025-11-25` Streamable HTTP)** serv
 
 <p align="center">
   <a href="#-overview"><b>Overview</b></a> •
+  <a href="#-demo-video"><b>Demo Video</b></a> •
   <a href="#-key-features"><b>Key Features</b></a> •
   <a href="#-hackathon-prize-alignment"><b>Prize Tracks</b></a> •
   <a href="#-system-architecture"><b>Architecture</b></a> •
@@ -36,6 +38,24 @@ Instead of static shopping lists or isolated timers, imagine a household member 
 > *"Alexa, my baby spinach, paneer, and Greek yogurt expire tomorrow—plan 3 high-protein dinners under $38 and compare Amazon Fresh vs. Whole Foods for the missing ingredients."*
 
 **CartWeave** orchestrates **5 stateful MCP tools** over a single `Mcp-Session-Id` session, prioritizes expiring fridge inventory to prevent food waste, computes per-serving protein and calorie macros, performs real-time price and substitution arbitrage across **Amazon Fresh**, **Whole Foods Market**, and a **Local Co-op**, and returns interactive **MCP Apps UI** cards where users can swap meals, filter dietary constraints, or check out in a single tap.
+
+---
+
+## 🎬 Demo Video
+
+Watch CartWeave in action—demonstrating hands-free pantry rescue, 3-day high-protein meal planning, multi-store price arbitrage, and live MCP `2025-11-25` Streamable HTTP protocol inspection on the Echo Show 15 simulator:
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=kipLT1qAXUU" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.youtube.com/vi/kipLT1qAXUU/maxresdefault.jpg" alt="CartWeave Demo Video Walkthrough — Amazon Developer Hackathon Submission" width="90%" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
+  </a>
+  <br><br>
+  <p>
+    <a href="https://www.youtube.com/watch?v=kipLT1qAXUU" target="_blank" rel="noopener noreferrer">
+      <b>▶️ Click Here to Watch the Full Walkthrough on YouTube (Amazon Developer Hackathon Submission)</b>
+    </a>
+  </p>
+</div>
 
 ---
 
@@ -61,7 +81,7 @@ Built for the **Build, Ship, Shape: Amazon Developer Hackathon**:
 | :--- | :--- |
 | **🥇 Primary Track — Alexa+** | Implements the official **MCP `2025-11-25` Streamable HTTP** specification (`POST`, `GET` SSE, `DELETE`), exposes `Mcp-Session-Id` session headers, and renders 4 rich multimodal **MCP Apps UI** widgets (`PANTRY_EXPIRY_GRID`, `MEAL_PLAN_MACRO_CARDS`, `STORE_ARBITRAGE_TABLE`, `ORDER_CONFIRMATION_CARD`) inside an Echo Show 15 simulator. |
 | **🛠️ Mini Challenge — AWS Builder** | Integrates `@aws-sdk/client-bedrock-runtime` (`ConverseCommand`) with live Claude 3.5 Sonnet and Amazon Nova Pro support, includes an automated zero-cost deterministic mock planner, and packages a complete AWS SAM infrastructure-as-code template ([`template.yaml`](./template.yaml)). |
-| **📖 Mini Challenge — Open Source** | Clean MIT-licensed monorepo ([`LICENSE`](./LICENSE)), automated specification compliance test suite (`npm run test:mcp`), system architecture diagrams, a 3-minute judge script, and a detailed 5-point Developer Friction Log ([`FRICTION_LOG.md`](./FRICTION_LOG.md)). |
+| **📖 Mini Challenge — Open Source** | Clean MIT-licensed monorepo ([`LICENSE`](./LICENSE)), automated specification compliance test suite (`npm run test:mcp`), system architecture diagrams, and a detailed 5-point Developer Friction Log ([`FRICTION_LOG.md`](./FRICTION_LOG.md)). |
 
 ---
 
@@ -225,6 +245,7 @@ CartWeave/
 │       │   │   ├── EchoShowFrame.tsx         # Echo Show 15 hardware bezel & status bar
 │       │   │   ├── McpAppsCanvas.tsx         # Multimodal cards container
 │       │   │   ├── McpProtocolInspector.tsx  # JSON-RPC 2.0 inspector drawer & test runner
+│       │   │   ├── ui.tsx                    # Shared UI primitives & badges
 │       │   │   └── cards/                    # 4 Interactive MCP Apps UI Cards
 │       │   │       ├── PantryExpiryCard.tsx
 │       │   │       ├── MealPlanMacroCard.tsx
@@ -266,7 +287,7 @@ Distributed under the **[MIT License](https://opensource.org/licenses/MIT)**. Se
 
 ## 🔗 Connect & Author
 
-
+**Harinarayana Avvari**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Harinarayana%20Avvari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-narayana-035ba1389/)
 [![GitHub](https://img.shields.io/badge/GitHub-harinarayana1457--cmyk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harinarayana1457-cmyk)
