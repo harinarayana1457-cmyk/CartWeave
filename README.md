@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🛒 CartWeave
-### Alexa+ Multi-Brand Pantry, Meal-Plan & Grocery Arbitrage Concierge
+### Alexa+ Multi-Brand Pantry, Meal-Plan & Grocery Arbitrage Concierge.
 
 A self-hosted **Model Context Protocol (MCP `2025-11-25` Streamable HTTP)** server and **Amazon Echo Show 15 Multimodal Alexa+ Simulator** powered by **Amazon Bedrock Converse API**. Automates expiring pantry rescue, high-protein meal planning, and multi-retailer grocery arbitrage across Amazon Fresh, Whole Foods Market, and Local Neighborhood Co-op.
 
@@ -287,7 +287,7 @@ Distributed under the **[MIT License](https://opensource.org/licenses/MIT)**. Se
 
 ## 🔗 Connect & Author
 
-**Harinarayana Avvari**
+**Harinarayana**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Harinarayana%20Avvari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-narayana-035ba1389/)
 [![GitHub](https://img.shields.io/badge/GitHub-harinarayana1457--cmyk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harinarayana1457-cmyk)
